@@ -1,1 +1,1 @@
-1. In der Iteration Planing dürfen alle Gruppenmitglieder zur jederzeit Aufgaben in den Blacklog schreiben. Diese dürfen aber dann nur gemeinsam durch die Projektleiter in die To-Do list geschoben werden. 
+1. In der Iteration Planing dürfen alle Gruppenmitglieder zur jederzeit Aufgaben in den Blacklog schreiben. Diese dürfen aber dann nur gemeinsam durch die Projektleiter in die To-Do List geschoben werden. 
