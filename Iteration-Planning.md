@@ -13,4 +13,6 @@ Vorgehen:
 - **Verschub 2** (Work Items List -> AKTUELLE ITERATION): Durch **PMs**, im Zuge des Iteration Plannings, Setzen DUE = Spätester Fertigstellungszeitpunkt für Aufgabe
 - **Verschub 3** (AKTUELLE ITERATION -> WORK IN PROGRESS): PMs (vorerst), Während Weekly oder auf Anfrage, Zuweisung Assignee (sofern noch offen)
 - **Verschub 4** (WORK IN PROGRESS -> PULL REQUEST VORLIEGEND): Nach dem pushen, Durch **Assignee**
-- **Verschub 5** (
+- **Verschub 5** (PULL REQUEST VORLIEGEND -> Verified): Nach Vereinigung mit main branch bzw. nach Abschluss Aufgabe (review erfolgte)
+- **Verschub 6** (Verified -> DONE): Bei Auslieferung an Kunden
+
