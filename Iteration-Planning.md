@@ -2,5 +2,17 @@ Betrifft: PMs
 Vorgehen:
 
 - GitHub: Project '[Iteration planning](https://github.com/Schmiddl99/experimenteverwaltung-i2/projects/3)'
-- Column Backlog: ALLE Teammitglieder dürfen Items hinzufügen
+
 - Move to ToDo: Nur durch PMs während Iteration planning (Due Date nicht vergessen!)
+
+- Säule NEW, **alle Teammitglieder** dürfen Aufgaben einstellen (egal welchen Umfangs)
+- **Verschieben 1** (NEW-> Work Items List): Durch **PMs**, Aufsplitten großer Aufgaben, Schätzung Aufwand&Priorität ggf. unter Konsultation der Experten aus Team; Convert to issue vornehmen
+		○ Skalen:
+			§ Aufwand A-B-C, Höchster Aufwand=A
+			§ Priorität 1-2-3, höchste Prio=1
+			§ XX: Fortlaufende Auggabe (Immer aktiv, ohne DUE)
+		○ Wir verzichten auf Estimation meetings und Planning Poker zwecks Vereinfachung
+- **Verschub 2** (Work Items List -> AKTUELLE ITERATION): Durch **PMs**, im Zuge des Iteration Plannings, Setzen DUE = Spätester Fertigstellungszeitpunkt für Aufgabe
+- **Verschub 3** (AKTUELLE ITERATION -> WORK IN PROGRESS): PMs (vorerst), Während Weekly oder auf Anfrage, Zuweisung Assignee (sofern noch offen)
+- **Verschub 4** (WORK IN PROGRESS -> PULL REQUEST VORLIEGEND): Nach dem pushen, Durch **Assignee**
+- **Verschub 5** (
