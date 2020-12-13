@@ -3,8 +3,6 @@ Vorgehen:
 
 - GitHub: Project '[Iteration planning](https://github.com/Schmiddl99/experimenteverwaltung-i2/projects/3)'
 
-- Move to ToDo: Nur durch PMs während Iteration planning (Due Date nicht vergessen!)
-
 - Säule NEW, **alle Teammitglieder** dürfen Aufgaben einstellen (egal welchen Umfangs)
 - **Verschieben 1** (NEW-> Work Items List): Durch **PMs**, Aufsplitten großer Aufgaben, Schätzung Aufwand&Priorität ggf. unter Konsultation der Experten aus Team; Convert to issue vornehmen
 		○ Skalen:
