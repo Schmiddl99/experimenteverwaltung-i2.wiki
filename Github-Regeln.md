@@ -1,6 +1,8 @@
 1. In der Iteration Planing dürfen alle Gruppenmitglieder zur jederzeit Aufgaben in den Blacklog schreiben. Diese dürfen aber dann nur gemeinsam durch die Projektleiter in die To-Do List geschoben werden. 
 
-2. Wenn Aufgaben vom Backlog in die To-Do Liste verschoben werden, muss vorher die Aufgaben Definition im OpenUP gelesen werden und umgesetzt werden. 
+2. Wenn Aufgaben vom Backlog in die To-Do Liste verschoben werden, muss vorher die Aufgaben Definition im OpenUP gelesen werden und umgesetzt werden.
+
+[Wiki-Artikel: Iteration Planning](https://github.com/Schmiddl99/experimenteverwaltung-i2/wiki/Iteration-Planning) 
 
 ### Git Konventionen zur Erstellung eines neuen Features
 
