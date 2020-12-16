@@ -48,7 +48,8 @@
 2. Bei kleinen Fehlern, Typos oder Missverständlichkeiten, die direkt bestimmte Stellen im Code betreffen, sollte ein Kommentar zu der Änderung hinzugefügt werden. (indem man in Github bei der Änderung auf das blaue Plus klickt)
 3. Bei generellen Fehlern oder Missverständlichkeiten kann auch die Kommentarfunktion von Pull Requests verwendet werden.
 4. Bei größeren Missverständlichkeiten oder Uneinigkeiten sollte das persönliche Gespräch mit dem Einzelnen gesucht werden. Wichtig ist, dass die Erkenntnisse für andere Teammitglieder an dem Pull Request kommentiert werden müssen.
-5. Review abschließen.
+5. Review abschließen und Branch mergen.
+6. Feature-Branch direkt löschen.
 
 
    
