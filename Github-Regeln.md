@@ -47,6 +47,9 @@
 1. Code-Änderungen ansehen und prüfen.
 2. Bei kleinen Fehlern, Typos oder Missverständlichkeiten, die direkt bestimmte Stellen im Code betreffen, sollte ein Kommentar zu der Änderung hinzugefügt werden. (indem man in Github bei der Änderung auf das blaue Plus klickt)
 3. Bei generellen Fehlern oder Missverständlichkeiten kann auch die Kommentarfunktion von Pull Requests verwendet werden.
+3.1 Jeder Reviewer ist dazu verpflichtet die Kommentare zu lesen
+3.2 Durch das Emoji "Daumen hoch" wird dem Kommentar still zugestimmt
+3.3 Ablehnung oder Kritik des Kommentars muss schriftlich mit einem Kommentar erfolgen und ist nicht durch ein Emoji möglich
 4. Bei größeren Missverständlichkeiten oder Uneinigkeiten sollte das persönliche Gespräch mit dem Einzelnen gesucht werden. Wichtig ist, dass die Erkenntnisse für andere Teammitglieder an dem Pull Request kommentiert werden müssen.
 5. Review abschließen und Branch mergen.
 6. Feature-Branch direkt löschen.
